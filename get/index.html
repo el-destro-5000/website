@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Chonk Crunch</title>
+<meta name="description" content="Get Chonk Crunch, the cozy cat merge puzzle, on the App Store or Google Play.">
+<meta name="theme-color" content="#0a0712">
+<!-- eldestro5000.com/get — one link that lands a phone on the right store listing.
+     iPhone/iPad -> App Store, Android -> Google Play, anything else stays on this page (both
+     badges + a QR code back to this URL, so a desktop visitor can hand off to their phone).
+     iPadOS 13+ reports a Mac user agent, hence the maxTouchPoints check. location.replace keeps
+     this hop out of the back-button history. The QR SVG is inlined and the badges are
+     self-hosted: like the rest of the site, this page makes zero third-party requests until the
+     visitor is sent to a store. -->
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+      location.replace('https://apps.apple.com/app/id6843888511');
+    } else if (/Android/i.test(ua)) {
+      location.replace('https://play.google.com/store/apps/details?id=com.eldestro5000.chonkcrunch');
+    }
+  })();
+</script>
+<style>
+  @font-face {
+    font-family: 'Anton';
+    font-style: normal; font-weight: 400; font-display: swap;
+    src: url('../fonts/anton-400-latin.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Archivo';
+    font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url('../fonts/archivo-var-latin.woff2') format('woff2');
+  }
+  :root { --bg: #0a0712; --line: #281c44; --text: #f6eeff; --text-muted: #ab9ec6; --teal: #3fe0d8; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 40px 16px; background: var(--bg); color: var(--text);
+    font-family: Archivo, system-ui, -apple-system, sans-serif; text-align: center;
+  }
+  main { max-width: 520px; }
+  .icon { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 0 40px rgba(255, 157, 61, .28); }
+  h1 { margin: 22px 0 8px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 44px; letter-spacing: .01em; text-transform: uppercase; }
+  p { margin: 0; color: var(--text-muted); line-height: 1.6; }
+  .badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 28px 0 34px; }
+  .badges img { height: 48px; width: auto; display: block; }
+  .qr { width: 184px; height: 184px; display: block; margin: 0 auto 12px; border-radius: 10px; }
+  .back { display: inline-block; margin-top: 30px; color: var(--teal); font-size: 14px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="../chonk-crunch-icon.webp" width="112" height="112" alt="Chonk Crunch &mdash; a very round, very fluffy ginger cat">
+  <h1>Chonk Crunch</h1>
+  <p>A cozy cat merge puzzle for iPhone, iPad and Android.</p>
+  <div class="badges">
+    <a href="https://apps.apple.com/app/id6843888511" rel="noopener"><img src="../app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.eldestro5000.chonkcrunch" rel="noopener"><img src="../google-play-badge.png" width="161" height="48" alt="Get it on Google Play"></a>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="qr" role="img" aria-label="QR code for eldestro5000.com/get" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#000" d="M4 4.5h7m5 0h2m1 0h3m4 0h7m-29 1h1m5 0h1m1 0h1m6 0h2m2 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m4 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h3m1 0h3m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h5m3 0h4m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m4 0h1m1 0h2m2 0h1m4 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m3 0h5m1 0h2m-19 1h1m1 0h4m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h2m1 0h1m-28 1h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h2m2 0h2m3 0h2m1 0h2m-28 1h2m4 0h2m4 0h1m2 0h3m3 0h2m3 0h1m-24 1h3m1 0h2m2 0h1m1 0h1m2 0h2m1 0h2m2 0h2m3 0h1m-29 1h1m1 0h2m1 0h3m3 0h1m2 0h1m4 0h4m4 0h1m-27 1h1m6 0h1m2 0h3m8 0h1m1 0h1m1 0h3m-28 1h1m4 0h3m2 0h2m2 0h2m1 0h3m2 0h1m1 0h1m1 0h2m-16 1h1m1 0h1m2 0h1m2 0h1m2 0h5m-28 1h1m4 0h2m1 0h2m1 0h1m4 0h2m1 0h1m2 0h1m1 0h1m-26 1h3m2 0h1m2 0h2m1 0h4m2 0h4m3 0h1m-25 1h2m2 0h4m1 0h2m1 0h1m3 0h1m1 0h2m3 0h1m1 0h2m1 0h1m-29 1h2m2 0h2m4 0h1m1 0h2m1 0h2m4 0h3m1 0h2m-27 1h2m2 0h1m1 0h1m2 0h1m1 0h2m3 0h2m2 0h5m1 0h1m-19 1h2m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m3 0h4m-28 1h7m3 0h6m3 0h2m1 0h1m1 0h1m1 0h2m-28 1h1m5 0h1m1 0h2m1 0h1m2 0h3m1 0h3m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h6m-25 1h1m1 0h3m1 0h1m1 0h1m5 0h1m3 0h1m4 0h1m1 0h3m-28 1h1m1 0h3m1 0h1m5 0h1m2 0h1m4 0h2m1 0h3m1 0h2m-29 1h1m5 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m-29 1h7m3 0h1m1 0h2m1 0h2m3 0h1m2 0h2"/></svg>
+  <p>On a computer? Scan with your phone&rsquo;s camera.</p>
+  <a class="back" href="../chonk-crunch/">&#9666; More about Chonk Crunch</a>
+</main>
+</body>
+</html>
