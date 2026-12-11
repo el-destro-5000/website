@@ -21,10 +21,10 @@
      already ships, so this page costs no extra font bytes and makes ZERO third-party requests.
      Licenses live in ../fonts/ as OFL 1.1 requires.
 
-     Kept intentionally minimal. There are no screenshots, review quotes, ratings or store badges
-     here because none exist yet — the game is not live on either store, and a "Download on the
-     App Store" button that goes nowhere is the same dead-link mistake as an href="#" social chip.
-     Add them when the listings are real. */
+     Kept intentionally minimal: no screenshots, review quotes or ratings. Live on the App Store
+     and Google Play since 2026-12-10; the hero carries both official badges, self-hosted at the
+     site root (../app-store-badge.svg, ../google-play-badge.png) so the page stays third-party
+     free. Same artwork and listings as the homepage cabinet and /get. */
 
   @font-face {
     font-family: 'Anton';
@@ -145,6 +145,8 @@
     text-transform: uppercase;
     filter: drop-shadow(0 0 30px rgba(255, 45, 142, .4));
   }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+  .stores img { height: 48px; width: auto; display: block; }
   .tagline {
     margin: 20px 0 0;
     font-family: var(--mono); font-size: 14px; letter-spacing: .3em;
@@ -238,6 +240,10 @@
            alt="Chonk Crunch &mdash; a very round, very fluffy ginger cat" fetchpriority="high">
       <h1 class="gradient-text">Chonk Crunch</h1>
       <p class="tagline">Drop &middot; Merge &middot; Chonk</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6843888511" rel="noopener"><img src="../app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.eldestro5000.chonkcrunch" rel="noopener"><img src="../google-play-badge.png" width="161" height="48" alt="Get it on Google Play"></a>
+      </div>
     </div>
   </header>
 
@@ -270,8 +276,6 @@
         <span class="diamond" aria-hidden="true"></span>
         <span>EL DESTRO 5000</span>
       </a>
-      <!-- No store badges. The game is not live on the App Store or Google Play yet; a badge
-           linking nowhere is worse than no badge. Add both when the listings go public. -->
       <div class="chips">
         <a class="email" href="mailto:contact@eldestro5000.com">contact@eldestro5000.com</a>
         <a href="privacy/">PRIVACY POLICY</a>
