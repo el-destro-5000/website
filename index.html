@@ -364,6 +364,16 @@
     text-transform: uppercase; color: var(--teal);
   }
   .cabinet-body p { margin: 16px 0 0; font-size: 16px; line-height: 1.6; color: var(--text-muted); }
+  /* Chonk Crunch cabinet: a <div> with its title link stretched over the whole card, so the
+     store badges inside can be real links of their own (an <a> can't contain an <a>). */
+  .cabinet.has-stores { position: relative; }
+  .cabinet-link, .cabinet-link:hover { color: inherit; }
+  .cabinet-link::after { content: ""; position: absolute; inset: 0; }
+  .cabinet-stores {
+    position: relative; z-index: 1;
+    display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;
+  }
+  .cabinet-stores img { height: 40px; width: auto; display: block; }
   .cabinet-enter {
     display: inline-block; margin-top: auto; padding-top: 18px;
     font-family: var(--mono); font-size: 12px; letter-spacing: .2em;
@@ -638,8 +648,10 @@
        stores — those PAGES must never move or 404, only the homepage link to them went away.
        Four games, four slots: still no invented titles and no "coming soon" filler cabinets —
        a cabinet appears here only when its game is real. (Buffalo & Co. Solitaire, Gold Rush and Kitty Cab
-       Jam are live on Google Play and their game pages link the listings; Chonk Crunch is not on a store
-       yet, so its page has no store link. kitty-cab-jam/privacy/ is store-linked too.) -->
+       Jam are live on Google Play and their game pages link the listings. kitty-cab-jam/privacy/ is
+       store-linked too. Chonk Crunch is live on both stores and its cabinet carries both badges:
+       that cabinet is a <div>, not an <a>, because links can't nest — its title link is stretched
+       over the card instead, and the badges sit above that stretched link.) -->
   <section class="section" id="games">
     <div class="section-head">
       <p class="kicker pink">&gt; GAME_SELECT</p>
@@ -647,20 +659,24 @@
       <p>Four games on the floor now. One is very round, one is wearing a tuxedo, one just rode in wearing a cattleman hat, and one is a taxi full of kittens.</p>
     </div>
     <div class="cabinet-row">
-      <a class="cabinet" href="chonk-crunch/">
+      <div class="cabinet has-stores">
         <div class="topbar" aria-hidden="true"></div>
         <div class="cabinet-slot"><span>CAB 01</span><span>MERGE PUZZLE</span></div>
         <div class="cabinet-inner">
           <img class="cabinet-art" src="chonk-crunch-icon.webp" width="132" height="132"
                alt="Chonk Crunch &mdash; a very round, very fluffy ginger cat" loading="lazy">
           <div class="cabinet-body">
-            <h3>Chonk Crunch</h3>
+            <h3><a class="cabinet-link" href="chonk-crunch/">Chonk Crunch</a></h3>
             <span class="cabinet-tagline">Drop &middot; Merge &middot; Chonk</span>
             <p>A cozy cat merge puzzle. Drop round, extremely fluffy cats into the jar, watch two of a kind squish into something bigger, and spend what you earn furnishing a cat caf&eacute;. No timers, no pressure.</p>
+            <div class="cabinet-stores">
+              <a href="https://apps.apple.com/app/id6843888511" rel="noopener"><img src="app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+              <a href="https://play.google.com/store/apps/details?id=com.eldestro5000.chonkcrunch" rel="noopener"><img src="google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a>
+            </div>
             <span class="cabinet-enter">Enter <span aria-hidden="true">&#9656;</span></span>
           </div>
         </div>
-      </a>
+      </div>
       <a class="cabinet" href="buffalo-co-solitaire/">
         <div class="topbar" aria-hidden="true"></div>
         <div class="cabinet-slot"><span>CAB 02</span><span>KLONDIKE SOLITAIRE</span></div>
